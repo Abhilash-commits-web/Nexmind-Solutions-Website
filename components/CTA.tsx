@@ -32,7 +32,7 @@ export default function CTA() {
           {/* CTA Button */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
             <a
-              href="mailto:demo@nexmind.com"
+              href="mailto:info@nexmind.co.in"
               className="w-full sm:w-auto inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-lg font-semibold text-[#0a2540] shadow-2xl hover:bg-gray-50 hover:scale-105 transition-all duration-200"
             >
               <svg className="mr-3 w-6 h-6" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">

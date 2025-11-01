@@ -20,18 +20,23 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-gray-900 mb-4">Product</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/platform" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
-                  Platform
-                </Link>
-              </li>
-              <li>
-                <Link href="/solutions" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                <Link href="/solutions/saas" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   Solutions
                 </Link>
               </li>
               <li>
                 <Link href="/pricing" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   Pricing
+                </Link>
+              </li>
+              <li>
+                <Link href="/integrations" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                  Integrations
+                </Link>
+              </li>
+              <li>
+                <Link href="/resources" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                  Resources
                 </Link>
               </li>
             </ul>
@@ -42,18 +47,13 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-gray-900 mb-4">Company</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/company" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                <Link href="/about" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   About Us
                 </Link>
               </li>
               <li>
                 <Link href="/contact" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   Contact
-                </Link>
-              </li>
-              <li>
-                <Link href="/careers" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
-                  Careers
                 </Link>
               </li>
             </ul>
@@ -64,17 +64,17 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-gray-900 mb-4">Legal</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/privacy" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                <Link href="/legal/privacy" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                <Link href="/legal/terms" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   Terms of Service
                 </Link>
               </li>
               <li>
-                <Link href="/security" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
+                <Link href="/legal/security" className="text-sm text-gray-600 hover:text-[#007bff] transition-colors">
                   Security
                 </Link>
               </li>

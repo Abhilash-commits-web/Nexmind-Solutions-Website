@@ -19,24 +19,27 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex lg:gap-x-8">
-            <Link href="/platform" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
-              Platform
-            </Link>
-            <Link href="/solutions" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
+            <Link href="/solutions/saas" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
               Solutions
             </Link>
             <Link href="/pricing" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
               Pricing
             </Link>
-            <Link href="/company" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
-              Company
+            <Link href="/resources" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
+              Resources
+            </Link>
+            <Link href="/integrations" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
+              Integrations
+            </Link>
+            <Link href="/about" className="text-base font-medium text-gray-700 hover:text-[#007bff] transition-colors">
+              About
             </Link>
           </div>
 
           {/* CTA Button - Desktop */}
           <div className="hidden lg:flex lg:flex-1 lg:justify-end">
             <Link
-              href="#contact"
+              href="/contact"
               className="rounded-lg bg-[#007bff] px-6 py-3 text-base font-semibold text-white shadow-lg hover:bg-[#0056b3] hover:-translate-y-0.5 hover:shadow-xl transition-all duration-200"
             >
               Request a Demo
@@ -69,14 +72,7 @@ export default function Header() {
           <div className="lg:hidden py-6 border-t border-gray-200 mt-2">
             <div className="space-y-2 py-4">
               <Link
-                href="/platform"
-                className="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Platform
-              </Link>
-              <Link
-                href="/solutions"
+                href="/solutions/saas"
                 className="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
                 onClick={() => setMobileMenuOpen(false)}
               >
@@ -90,16 +86,30 @@ export default function Header() {
                 Pricing
               </Link>
               <Link
-                href="/company"
+                href="/resources"
                 className="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Company
+                Resources
+              </Link>
+              <Link
+                href="/integrations"
+                className="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Integrations
+              </Link>
+              <Link
+                href="/about"
+                className="block rounded-lg px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                About
               </Link>
             </div>
             <div className="py-4">
               <Link
-                href="#contact"
+                href="/contact"
                 className="block rounded-lg bg-[#007bff] px-6 py-3 text-center text-base font-semibold text-white hover:bg-[#0056b3] transition-colors"
                 onClick={() => setMobileMenuOpen(false)}
               >
