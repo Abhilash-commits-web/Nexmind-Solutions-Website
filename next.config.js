@@ -51,6 +51,9 @@ const nextConfig = {
 
   // React strict mode for better debugging
   reactStrictMode: true,
+
+  // Enable standalone output for Docker
+  output: 'standalone',
 }
 
 module.exports = nextConfig
